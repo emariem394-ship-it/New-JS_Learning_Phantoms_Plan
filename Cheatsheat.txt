@@ -1,0 +1,61 @@
+1.Variables: 
+The variables represets a place in the memory that holds a value to use at another time.
+
+it can be used multiple times.
+
+the main importance of it that you can use it for a value that you use in different places, then if you want to change this value you don't need to change the value everywhere
+instead you can replace the variable value one time then it will be changed from every where the variable is used there.
+accept the const, it can't be changed.
+
+Examples:
+- Boolean: have two values, true and false.
+- String: anything is wrapped by single quotes or duple quotes.
+- Number: any numerical value.
+- undefiend: uninitializes variable.
+
+2.The Difference Between == and ===:
+- ==: compares two operatos in aspect of their value.
+- ===: compares two operatord in aspect of both their value and their data type.
+
+Examples:
+(5 == 5); //true
+(5 == '5') //true
+
+(5 === 5); //true
+(5 === '5') //false
+
+3.Conditions Statments: 
+perform a block of code if a specific condition is true.
+
+it may consist of a sequence of conditions statemnts(if, if else, else):
+- if: the first one to be checked if it's condition matchs
+- if else: if (if statemnt) doesn't match the (if else) second is checked.
+- else: if none of above tru this with perform it's block of code.
+
+Example:
+if(number > 10){
+    console.log('The number is greater than 10');
+}
+if else(number < 10){
+    console.log('The number is less than 10');
+}
+else{
+    console.log('The number is equal 10');
+}
+
+4.Loops:
+the loop used for iterate something multiple times and perform a specific block of code by the number of iteration times.
+
+There are two types of loops:
+-for loop: it consists of 3 operations separated by a semicolon and enclosed in parantheses(initializaion, condition, increament or decreament(afterthought))
+-while loop: it consists of a condition. it executes a block of code as long as the condition is true.
+
+Examples:
+for (let i = 0; i < 9; i++) {
+  console.log(i);
+}
+
+while (n < 3) {
+    console.log(n)
+  n++;
+}
