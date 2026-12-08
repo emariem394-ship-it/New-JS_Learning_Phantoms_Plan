@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*General Style*/
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+        }
+        body{
+            background: 
+                radial-gradient(farthest-corner circle at 80% 90%,#1e1c38, #0F172A 30% 50%, transparent 70%),
+                radial-gradient(farthest-side circle at 10% 10%,#172424 10%, #0F172A 50%)
+                no-repeat;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /*main content*/
+        .card{
+            width: 70%;
+            background-color: #232b3d;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 3px 3px 30px 5px black;
+        }
+
+        h1{
+            color: black;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .info{
+            line-height: 0.9;
+        }
+        .info > p{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .info > p::before{
+            content: "→";
+            color: black;
+            font-weight: 900;
+            font-size: 25px;
+        }
+        button{
+            border: 1px black solid;
+            padding: 10px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .start-btn{
+            background-color: blue;
+            color: white;
+        }
+        .start-btn:hover{
+            background-color: rgb(51, 51, 182);
+        }
+        .retry-btn{
+            background-color: #172424;
+            display: none;
+        }
+        .retry-btn:hover{
+            background-color: #284141;
+        }
+        .message{
+            padding: 10px 20px;
+        }
+        .green{
+            color: green;
+            background-color: black;
+            border: 1px solid green;
+        }
+        .red{
+            color: red;
+            background-color: black;
+            border: red 1px solid;
+        }
+        
+        .hint{
+            display: none;
+            background-color: black;
+            color: blue;
+            border: 1px solid blue;
+        }
+
+        .message, .hint{
+            width: 50%;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <main class="card">
+        <header>
+            <h1>Number Detective Game</h1>
+        </header>
+
+        <section class="info">
+            <p>The player should guess what is the secret value.</p>
+            <p>The program will give you a hint if the value is incorrect.</p>
+            <div class="buttons">
+                <button class="start-btn" onclick="startGame()">Start Game</button>
+                <button class="retry-btn" onclick="startGame()">Retry</button>
+            </div>
+        </section>
+        
+        <section>
+            <p class="message"></p>
+            <p class="hint"></p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
