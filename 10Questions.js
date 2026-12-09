@@ -69,3 +69,4 @@ D) It pauses the loop execution indefinitely.
 //Answer:
 while: بتفحص الشرط الأول، ولو الشرط صح تنفذ الكود.
 do-while: بتنّفذ الكود الأول مرة واحدة على الأقل، وبعد كده بتفحص الشرط.
+Faiza Mohamed Ramadan 
